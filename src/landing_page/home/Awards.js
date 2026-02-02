@@ -1,0 +1,52 @@
+import React from "react";
+
+function Awards() {
+  return (
+    <div className="container">
+      <div className="row">
+        <div className="col-6 p-5">
+          <img src="media/images/AwardImages.png" alt="Award Image" height="350px"/>
+        </div>
+        <div className="col-6 p-5">
+          <h1>Largest stock broker in India</h1>
+          <p className="mb-5">
+            2+ million Zerodha clients contaributes to over 15% of all the
+            volumes in India daily by trading and investing in:
+          </p>
+
+          <div className="row">
+            <div className="col-6">
+              <ul>
+                <li>
+                  <p> Futures and Options </p>
+                </li>
+                <li>
+                  <p> Commodity derivatives </p>
+                </li>
+                <li>
+                  <p> Currency derivatives </p>
+                </li>
+              </ul>
+            </div>
+
+            <div className="col-6">
+              <ul>
+                <li>
+                  <p> Stocks in Ipos </p>
+                </li>
+                <li>
+                  <p> Direct mutual funds </p>
+                </li>
+                <li>
+                  <p> Bonds and Goverments</p>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+export default Awards;
